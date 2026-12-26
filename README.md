@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:312e81,100:0284c7&height=210&section=header&text=Tushar%20Parihar&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Web3%20Builder%20%7C%20422%2B%20LeetCode&descAlignY=60&descSize=18" width="100%" alt="Tushar Parihar Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:312e81,100:0284c7&height=210&section=header&text=Tushar%20Parihar&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%2B%20Web3%20Builder%20%7C%20422%2B%20LeetCode&descAlignY=60&descSize=18" width="100%" alt="Tushar Parihar Banner" />
 </div>
 
 <!-- Multi-language Animated Greeting -->
