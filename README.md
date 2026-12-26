@@ -12,7 +12,7 @@
 
 <div align="center">
   <p>
-    <strong>💼 Full Stack Developer Intern @ AI Shipshape Ltd. (UK)</strong> &nbsp;•&nbsp;
+    <strong>🚀 Full Stack Developer (MERN &amp; TypeScript)</strong> &nbsp;•&nbsp;
     <strong>🎓 Final-Year B.Tech CSE @ JKLU (9.18 CGPA)</strong> &nbsp;•&nbsp;
     <strong>📍 Jaipur, India</strong>
   </p>
@@ -33,7 +33,7 @@
 
 ```yaml
 name: Tushar Parihar
-role: Full Stack Developer Intern @ AI Shipshape Ltd. (Reading, UK · Remote)
+role: Full Stack Developer (MERN, TypeScript & Backend Systems)
 education: B.Tech CSE @ JK Lakshmipat University, Jaipur (2023–2027) | CGPA: 9.18/10
 teaching: 2x Teaching Assistant — DSA (2025) & Design and Analysis of Algorithms (2026)
 gate_2026: Qualified — Score 460 | AIR 10929 (CS & IT)
