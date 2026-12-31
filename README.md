@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:312e81,100:0284c7&height=210&section=header&text=Tushar%20Parihar&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%2B%20Web3%20Builder%20%7C%20422%2B%20LeetCode&descAlignY=60&descSize=18" width="100%" alt="Tushar Parihar Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:312e81,100:0284c7&height=210&section=header&text=Tushar%20Parihar&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%2B%20Web3%20Builder%20%7C%20427%2B%20LeetCode&descAlignY=60&descSize=18" width="100%" alt="Tushar Parihar Banner" />
 </div>
 
 <!-- Multi-language Animated Greeting -->
@@ -20,7 +20,7 @@
   <!-- Quick Links -->
   <p>
     <a href="https://portfolio-virid-chi-81.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live_Site-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://leetcode.com/u/tusharparihar45/"><img src="https://img.shields.io/badge/LeetCode-422+_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+    <a href="https://leetcode.com/u/tusharparihar45/"><img src="https://img.shields.io/badge/LeetCode-427+_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
     <a href="https://www.linkedin.com/in/tushar-parihar-4735b2350/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:tusharparihar0408@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <img src="https://komarev.com/ghpvc/?username=Tusharparihar05&color=38bdf8&style=for-the-badge&label=VIEWS" alt="Profile Views" />
@@ -38,7 +38,7 @@ education: B.Tech CSE @ JK Lakshmipat University, Jaipur (2023–2027) | CGPA: 9
 teaching: 2x Teaching Assistant — DSA (2025) & Design and Analysis of Algorithms (2026)
 gate_2026: Qualified — Score 460 | AIR 10929 (CS & IT)
 focus: [React, TypeScript, Node.js, Express, MongoDB, Redis, Neo4j, Docker, REST APIs]
-leetcode: 422+ solved | 155-day max streak | 314 active days | 13 badges in 2026
+leetcode: 427+ solved | 155-day max streak | 319 active days | 14 badges in 2026
 interests: [System Design, Full-Stack Architecture, AI Agents, Cloud & DevOps, Web3]
 off_keyboard: [Cricket, Football, Badminton, Travelling, Movies & Web Series, Chai ☕]
 ```
@@ -53,7 +53,7 @@ off_keyboard: [Cricket, Football, Badminton, Travelling, Movies & Web Series, Ch
 | **🤖 VidyaBot** | `React` `TypeScript` `Node.js` `Express` `MongoDB` `Redis` `FastAPI` `Docker` | AI concept learning portal generating Markdown + KaTeX, Canvas animations & avatar videos with JWT auth, rate limiting & 3-layer caching | [Code](https://github.com/Tusharparihar05/VidyaBot-AI-Powered-Concept-Learning-Portal) |
 | **🏥 MediChain** | `React` `Node.js` `MongoDB` `Solidity` `Hardhat` `IPFS` `Groq AI` `Razorpay` | Decentralized healthcare platform with ERC-721 appointment NFTs, AI report analysis (20+ languages), live queues & UPI payments | [Live](https://hospital-blockchain-project.vercel.app/) · [Code](https://github.com/Tusharparihar05/hospital-blockchain-project) |
 | **📚 LMS System** | `React` `TypeScript` `Node.js` `Express` `MongoDB` | Role-based Learning Management System with Admin, Faculty & Student dashboards, auto-grading & performance analytics | [Code](https://github.com/sarthakpdt/LMS-System-Minor-Project) |
-| **🌍 Land Registry Web3** | `React` `Polygon` `Solidity` `Web3.js` `IPFS` `Hardhat` | Decentralized land registry with GPS + IPFS hashing, atomic smart contract escrow, title history & searchable marketplace | [Code](https://github.com/Tusharparihar05/land-registry-web3) |
+| **🌍 Land Registry Web3** | `React` `Polygon` `Solidity` `Ethers.js` `IPFS` `Hardhat` | Live on Polygon Amoy — wallet-less title verification, scannable QR certificates, PDF signature forensics & OCR, duplicate-plot fraud guard & OpenStreetMap | [Live](https://land-registry-web3.vercel.app) · [Code](https://github.com/Tusharparihar05/land-registry-web3) |
 | **🔐 EduLocker** | `React` `Ethereum` `Solidity` `IPFS` | Tamper-proof academic document vault eliminating certificate fraud via on-chain hash anchoring | [Live](https://tusharedulocker.vercel.app/) · [Code](https://github.com/Tusharparihar05/edulocker) |
 | **🎒 CampusFind** | `HTML5` `CSS3` `Flexbox` `Responsive UI` | Clean mobile-first Campus Lost & Found reporting portal built with zero frameworks | [Code](https://github.com/Tusharparihar05/CampusFind) |
 
@@ -115,13 +115,13 @@ off_keyboard: [Cricket, Football, Badminton, Travelling, Movies & Web Series, Ch
 
   | Metric | Count |
   |---|---|
-  | 🟢 Easy | **136** |
-  | 🟡 Medium | **206** |
-  | 🔴 Hard | **80** |
-  | **🎯 Total Solved** | **422** |
+  | 🟢 Easy | **139** |
+  | 🟡 Medium | **207** |
+  | 🔴 Hard | **81** |
+  | **🎯 Total Solved** | **427** |
   | **🔥 Max Streak** | **155 Days** |
-  | **📅 Active Days (2026)** | **314 Days** |
-  | **🏅 Badges Earned (2026)** | **13 Badges** |
+  | **📅 Active Days (2026)** | **319 Days** |
+  | **🏅 Badges Earned (2026)** | **14 Badges** |
 
   <br />
 
@@ -134,7 +134,7 @@ off_keyboard: [Cricket, Football, Badminton, Travelling, Movies & Web Series, Ch
 
   <br />
 
-  **9 Consecutive Monthly Daily Coding Challenge (DCC) Badges — 2026**
+  **10 Consecutive Monthly Daily Coding Challenge (DCC) Badges — 2026**
 
   ![Mar DCC](https://img.shields.io/badge/DCC-Mar_2026-4ADE80?style=flat-square&logo=leetcode&logoColor=white)
   ![Apr DCC](https://img.shields.io/badge/DCC-Apr_2026-60A5FA?style=flat-square&logo=leetcode&logoColor=white)
@@ -145,6 +145,7 @@ off_keyboard: [Cricket, Football, Badminton, Travelling, Movies & Web Series, Ch
   ![Sep DCC](https://img.shields.io/badge/DCC-Sep_2026-2DD4BF?style=flat-square&logo=leetcode&logoColor=white)
   ![Oct DCC](https://img.shields.io/badge/DCC-Oct_2026-F97316?style=flat-square&logo=leetcode&logoColor=white)
   ![Nov DCC](https://img.shields.io/badge/DCC-Nov_2026-C084FC?style=flat-square&logo=leetcode&logoColor=white)
+  ![Dec DCC](https://img.shields.io/badge/DCC-Dec_2026-F43F5E?style=flat-square&logo=leetcode&logoColor=white)
 </div>
 
 ---
